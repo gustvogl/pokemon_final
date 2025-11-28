@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 4 - Nintendo Switch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ex_4.css">
+    <link href="https://fonts.cdnfonts.com/css/zepto" rel="stylsesheet">
+<body>
+    <div class="nintendo-switch">
+        
+        <div class="joycon left">
+            <div class="top-buttons"><div class="btn-minus"></div></div>
+            <div class="stick"><div class="stick-top"></div></div>
+            <div class="d-pad">
+                <div class="arrow up"></div>
+                <div class="arrow left"></div>
+                <div class="arrow right"></div>
+                <div class="arrow down"></div>
+            </div>
+            <div class="capture-btn"></div>
+        </div>
+
+        <div class="console-screen">
+            <div class="screen-bezel">
+                <div class="screen-display">
+
+                    <!-- FUNDO -->
+                    <img class="bg-image" src="gif/792bd005486ba1956172fa8746e1e7b5.jpg" alt="fundo">
+
+                    <!-- TORRE POKEMON -->
+                    <div class="box-container">
+
+                        <div class="pokemon-item">
+                            <img src="gif/machop.gif" alt="machop">
+                            <span class="pokemon-name">Machop</span>
+                        </div>
+
+                        <div class="pokemon-item">
+                            <img src="gif/geodude.gif" alt="Geodude">
+                            <span class="pokemon-name">Geodude</span>
+                        </div>
+
+                        <div class="pokemon-item">
+                            <img src="gif/onix.gif" alt="Onix">
+                            <span class="pokemon-name">Onix</span>
+                        </div>
+
+                    </div>
+
+                    <div class="app-footer">
+                        <div class="btn-hint"><span class="key-circle">B</span> Sair</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="joycon right">
+            <div class="top-buttons">
+                <div class="btn-plus"><div class="v"></div><div class="h"></div></div>
+            </div>
+            <div class="abxy-pad">
+                <div class="btn x">X</div>
+                <div class="btn y">Y</div>
+                <div class="btn a">A</div>
+                <div class="btn b">B</div>
+            </div>
+            <div class="stick"><div class="stick-top"></div></div>
+            <div class="home-btn"><div class="home-ring"></div></div>
+        </div>
+
+    </div>
+
+    <script>
+        const btnB = document.querySelector('.btn.b');
+        function goBack() { window.location.href = 'index.html'; }
+        btnB.addEventListener('click', goBack);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Backspace' || e.key === 'Escape' || e.key.toLowerCase() === 'b')
+                goBack();
+        });
+    </script>
+</body>
+</html>

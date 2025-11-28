@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 9 - Nintendo Switch</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ex_9.css">
+    <link href="https://fonts.cdnfonts.com/css/zepto" rel="stylesheet">
+</head>
+
+<body>
+    <div class="nintendo-switch">
+
+        <!-- JOYCON ESQUERDO -->
+        <div class="joycon left">
+            <div class="top-buttons"><div class="btn-minus"></div></div>
+            <div class="stick"><div class="stick-top"></div></div>
+            <div class="d-pad">
+                <div class="arrow up"></div>
+                <div class="arrow left"></div>
+                <div class="arrow right"></div>
+                <div class="arrow down"></div>
+            </div>
+            <div class="capture-btn"></div>
+        </div>
+
+        <!-- TELA -->
+        <div class="console-screen">
+            <div class="screen-bezel">
+                <div class="screen-display">
+
+                    <!-- FUNDO -->
+                    <img class="bg-image" src="gif/2a0d4cc77d849f3067f724240e698e4d.jpg" alt="fundo">
+
+                    <!-- GRID EXERCÍCIO 9 -->
+                    <div class="grid-container">
+
+                        <!-- Sentret (diurno, centralizado) -->
+                        <div class="pokemon-item item-1">
+                            <img src="gif/sentret.gif" alt="Sentret">
+                            <span class="pokemon-name">Sentret</span>
+                        </div>
+
+                        <!-- Ledyba (diurno, centralizado) -->
+                        <div class="pokemon-item item-2">
+                            <img src="gif/ledyba.gif" alt="Ledyba">
+                            <span class="pokemon-name">Ledyba</span>
+                        </div>
+
+                        <!-- Hoothoot (noturno, direita) -->
+                        <div class="pokemon-item item-3">
+                            <img src="gif/hoothoot.gif" alt="Hoothoot">
+                            <span class="pokemon-name">Hoothoot</span>
+                        </div>
+
+                        <!-- Spinarak (noturno, direita) -->
+                        <div class="pokemon-item item-4">
+                            <img src="gif/spinarak.gif" alt="Spinarak">
+                            <span class="pokemon-name">Spinarak</span>
+                        </div>
+
+                    </div>
+
+                    <!-- RODAPÉ -->
+                    <div class="app-footer">
+                        <div class="btn-hint"><span class="key-circle">B</span> Sair</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- JOYCON DIREITO -->
+        <div class="joycon right">
+            <div class="top-buttons">
+                <div class="btn-plus"><div class="v"></div><div class="h"></div></div>
+            </div>
+            <div class="abxy-pad">
+                <div class="btn x">X</div>
+                <div class="btn y">Y</div>
+                <div class="btn a">A</div>
+                <div class="btn b">B</div>
+            </div>
+            <div class="stick"><div class="stick-top"></div></div>
+
+            <script>
+                const btnB = document.querySelector('.btn.b');
+                function goBack() { window.location.href = 'index.html'; }
+                btnB.addEventListener('click', goBack);
+
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Backspace' || e.key === 'Escape' || e.key.toLowerCase() === 'b')
+                        goBack();
+                });
+            </script>
+
+        </div>
+    </div>
+</body>
+</html>
